@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zerotoken"
+version = "0.1.1"
+description = "Local, indexed context for coding agents"
+requires-python = ">=3.11"
+dependencies = []
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.12,<2"]
+
+[project.scripts]
+zerotoken = "zerotoken.cli:main"
+docindex = "zerotoken.cli:main"
+
+[tool.setuptools]
+packages = ["zerotoken"]

@@ -1,0 +1,4905 @@
+{
+  "artifact": "4e931054d518a0c678534febb18eb2d1c6e58d381bf1fd1767c2a6575405fe64",
+  "runs": [
+    {
+      "project": "httpx",
+      "trial": 0,
+      "tree": "f4cad66013ad708bc9614d64f255663a349e55bd",
+      "counts": {
+        "files": 70,
+        "docs": 202,
+        "logs": 0,
+        "doc_files": 4
+      },
+      "instruction": {
+        "bytes": 310,
+        "o200k_base": 79,
+        "cl100k_base": 79
+      },
+      "db_bytes": 274432,
+      "initial_sync_ms": 22.09,
+      "rows": [
+        {
+          "phase": "setup",
+          "method": "zt",
+          "step": 0,
+          "wall_ms": 101.614,
+          "cpu_ms": 101.437,
+          "status": 0,
+          "command": "python3 -I ../zt.pyz setup --mode advisory",
+          "command_cost": {
+            "bytes": 42,
+            "o200k_base": 12,
+            "cl100k_base": 12
+          },
+          "output": {
+            "bytes": 1301,
+            "o200k_base": 428,
+            "cl100k_base": 425
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "5d936bc1f85abc9e7960faec0d3ed95ea202993d4b6137693f66186b36baa882"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 69.074,
+          "cpu_ms": 68.841,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search '#3023' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 77,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 163,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "63567bbcbada680fc0b2cb7b77a7a8016fa4b8893dccac58a690366e66a0e5a8"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 86.724,
+          "cpu_ms": 86.519,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section CHANGELOG.md 10",
+          "command_cost": {
+            "bytes": 59,
+            "o200k_base": 20,
+            "cl100k_base": 20
+          },
+          "output": {
+            "bytes": 491,
+            "o200k_base": 159,
+            "cl100k_base": 159
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "907dd18039cad2c082415e0910711aabc31d717fd716a818fcf743f9cd3311d7"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 4.694,
+          "cpu_ms": 5.776,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' '#3023' .",
+          "command_cost": {
+            "bytes": 29,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 93,
+            "o200k_base": 23,
+            "cl100k_base": 23
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "6b3be0acb0c06036ef47139d90f1b04e88d66d0c7768a4ca4488cbd7ae4b51c7"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 1.474,
+          "cpu_ms": 1.253,
+          "status": 0,
+          "command": "awk -v n=62 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./CHANGELOG.md",
+          "command_cost": {
+            "bytes": 94,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "output": {
+            "bytes": 138,
+            "o200k_base": 34,
+            "cl100k_base": 34
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "f8354de7ca8be556a92fb7da66c164f132a027874097c978dc93256d7472f7b2"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 4.864,
+          "cpu_ms": 6.215,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' '#2852' .",
+          "command_cost": {
+            "bytes": 29,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 121,
+            "o200k_base": 32,
+            "cl100k_base": 32
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "cc755918a7839570510fd1edf77dc9ffc1fcdb3900479b9e76f0813ec7f4dfba"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 1.655,
+          "cpu_ms": 1.256,
+          "status": 0,
+          "command": "awk -v n=98 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./CHANGELOG.md",
+          "command_cost": {
+            "bytes": 94,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "output": {
+            "bytes": 115,
+            "o200k_base": 29,
+            "cl100k_base": 29
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "beb75b26150cd64d817b8c35fa68a812b43312403a056a36a9b883f61e95b9e8"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 68.078,
+          "cpu_ms": 67.445,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search '#2852' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 77,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 191,
+            "o200k_base": 53,
+            "cl100k_base": 52
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "78844da8e68bb032efe2c9bd784fb022a1cc609b31b13a1d4c7aa833398d3db2"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 83.343,
+          "cpu_ms": 83.014,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section CHANGELOG.md 19",
+          "command_cost": {
+            "bytes": 59,
+            "o200k_base": 20,
+            "cl100k_base": 20
+          },
+          "output": {
+            "bytes": 466,
+            "o200k_base": 153,
+            "cl100k_base": 153
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "88743ab206d5d8d7ef3f8154c68e0384524e1db5671ac9719c348f9e8a1d55b5"
+        }
+      ]
+    },
+    {
+      "project": "pip",
+      "trial": 0,
+      "tree": "d7697d1a06a276fbd9f7aa2af824f8834df236ca",
+      "counts": {
+        "files": 572,
+        "docs": 471,
+        "logs": 0,
+        "doc_files": 129
+      },
+      "instruction": {
+        "bytes": 310,
+        "o200k_base": 79,
+        "cl100k_base": 79
+      },
+      "db_bytes": 1724416,
+      "initial_sync_ms": 124.96,
+      "rows": [
+        {
+          "phase": "setup",
+          "method": "zt",
+          "step": 0,
+          "wall_ms": 212.279,
+          "cpu_ms": 211.803,
+          "status": 0,
+          "command": "python3 -I ../zt.pyz setup --mode advisory",
+          "command_cost": {
+            "bytes": 42,
+            "o200k_base": 12,
+            "cl100k_base": 12
+          },
+          "output": {
+            "bytes": 1342,
+            "o200k_base": 438,
+            "cl100k_base": 436
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "df7090b9573162435f37b9ec43f2c6277906cced70bd6e42eb3da5d9ac096254"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 76.794,
+          "cpu_ms": 76.602,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search 'exceed its search depth' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 95,
+            "o200k_base": 30,
+            "cl100k_base": 30
+          },
+          "output": {
+            "bytes": 196,
+            "o200k_base": 43,
+            "cl100k_base": 42
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "4e7e2f94e4bfdb57cbe536372b35c57402261ea6a9c6eb1c51a6a5ea52cf7986"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 70.748,
+          "cpu_ms": 70.44,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section docs/html/topics/dependency-resolution.md 14",
+          "command_cost": {
+            "bytes": 88,
+            "o200k_base": 24,
+            "cl100k_base": 24
+          },
+          "output": {
+            "bytes": 776,
+            "o200k_base": 185,
+            "cl100k_base": 185
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "71b519097973178080d58fa297fc8031c31436ab1817ca06b513263d9d864ed9"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 5.0,
+          "cpu_ms": 7.206,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' 'exceed its search depth' .",
+          "command_cost": {
+            "bytes": 47,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 126,
+            "o200k_base": 24,
+            "cl100k_base": 24
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "0720755c83ae6d3de13c4e96859beac0b45b88ebbf2bbf6590c8d399e534e9ac"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 1.469,
+          "cpu_ms": 1.238,
+          "status": 0,
+          "command": "awk -v n=303 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./docs/html/topics/dependency-resolution.md",
+          "command_cost": {
+            "bytes": 124,
+            "o200k_base": 48,
+            "cl100k_base": 47
+          },
+          "output": {
+            "bytes": 347,
+            "o200k_base": 63,
+            "cl100k_base": 63
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "5f06a8422ed8124ddead1989060843a686b71c08c102f70c62e9b99f3741d325"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 6.997,
+          "cpu_ms": 13.397,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' 'changes by redistributors' .",
+          "command_cost": {
+            "bytes": 49,
+            "o200k_base": 18,
+            "cl100k_base": 18
+          },
+          "output": {
+            "bytes": 94,
+            "o200k_base": 24,
+            "cl100k_base": 23
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "f040806c6050fb27121b65ee89f2fafd3bb01c4ecc298a0153e41750e5902cb3"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 1.714,
+          "cpu_ms": 1.193,
+          "status": 0,
+          "command": "awk -v n=306 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./docs/html/development/issue-triage.md",
+          "command_cost": {
+            "bytes": 120,
+            "o200k_base": 51,
+            "cl100k_base": 49
+          },
+          "output": {
+            "bytes": 1354,
+            "o200k_base": 328,
+            "cl100k_base": 330
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "6785543335af965d5364bcaf66cea2688e3c0f33377ecec7d87fc9cdf0d47717"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 69.472,
+          "cpu_ms": 68.988,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search 'changes by redistributors' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 97,
+            "o200k_base": 29,
+            "cl100k_base": 29
+          },
+          "output": {
+            "bytes": 164,
+            "o200k_base": 43,
+            "cl100k_base": 41
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "f7d31534db672903856e7dae4162baf931a8256ae63686c73f4e3d3168dd6200"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 64.625,
+          "cpu_ms": 64.277,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section docs/html/development/issue-triage.md 11",
+          "command_cost": {
+            "bytes": 84,
+            "o200k_base": 27,
+            "cl100k_base": 26
+          },
+          "output": {
+            "bytes": 1826,
+            "o200k_base": 493,
+            "cl100k_base": 488
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "562fb3bae0f14e39862d9f1938f54333090dd19cde73f494410e918d125a7612"
+        }
+      ]
+    },
+    {
+      "project": "mkdocs",
+      "trial": 0,
+      "tree": "7e760e8b29522cf75f938a26935a6047742951c2",
+      "counts": {
+        "files": 264,
+        "docs": 77,
+        "logs": 0,
+        "doc_files": 18
+      },
+      "instruction": {
+        "bytes": 310,
+        "o200k_base": 79,
+        "cl100k_base": 79
+      },
+      "db_bytes": 237568,
+      "initial_sync_ms": 35.07,
+      "rows": [
+        {
+          "phase": "setup",
+          "method": "zt",
+          "step": 0,
+          "wall_ms": 127.431,
+          "cpu_ms": 127.039,
+          "status": 0,
+          "command": "python3 -I ../zt.pyz setup --mode advisory",
+          "command_cost": {
+            "bytes": 42,
+            "o200k_base": 12,
+            "cl100k_base": 12
+          },
+          "output": {
+            "bytes": 1279,
+            "o200k_base": 421,
+            "cl100k_base": 418
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "c61acdf19219a2e8a219a4b4a29df2e4fc10ab3d2336ab16204222494650f266"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 98.896,
+          "cpu_ms": 98.603,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search 'issue trackers' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 86,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 160,
+            "o200k_base": 40,
+            "cl100k_base": 40
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "736390d0ba9f16fbb085f0b85337da5559ca1ca1d7c0b69e20de1a5f82ff240a"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 69.134,
+          "cpu_ms": 68.856,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section README.md 5",
+          "command_cost": {
+            "bytes": 55,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 1434,
+            "o200k_base": 438,
+            "cl100k_base": 433
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "9c4027300fad1eb7cd68a7eef15bf57d47e89b34c9ade1bce5d1aa0159a56176"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 7.19,
+          "cpu_ms": 11.888,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' 'issue trackers' .",
+          "command_cost": {
+            "bytes": 38,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 91,
+            "o200k_base": 21,
+            "cl100k_base": 22
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "b222b8f18d62e4288e3358816e94989913d3ea846ca3b7b7204d00909841fc43"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 2.461,
+          "cpu_ms": 1.151,
+          "status": 0,
+          "command": "awk -v n=57 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./README.md",
+          "command_cost": {
+            "bytes": 91,
+            "o200k_base": 43,
+            "cl100k_base": 42
+          },
+          "output": {
+            "bytes": 1080,
+            "o200k_base": 310,
+            "cl100k_base": 304
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "2cfe7786eb23f820144c5fdc8e19062378625f98dbf2519cd514afba9e0dc1e6"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 6.898,
+          "cpu_ms": 8.976,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' 'Catalog of third-party plugins' .",
+          "command_cost": {
+            "bytes": 54,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 79,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "b9163f620798893501934d2aead812e2b3668373952c8c51a8a719361fa8258c"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 1.541,
+          "cpu_ms": 1.131,
+          "status": 0,
+          "command": "awk -v n=47 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./README.md",
+          "command_cost": {
+            "bytes": 91,
+            "o200k_base": 43,
+            "cl100k_base": 42
+          },
+          "output": {
+            "bytes": 150,
+            "o200k_base": 35,
+            "cl100k_base": 34
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "6bca040dd72bc4a246e149a592dad57d48eb2545d84529cba0a8cd1674972659"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 66.375,
+          "cpu_ms": 66.227,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search 'Catalog of third-party plugins' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 102,
+            "o200k_base": 30,
+            "cl100k_base": 30
+          },
+          "output": {
+            "bytes": 148,
+            "o200k_base": 40,
+            "cl100k_base": 39
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "fdec2f9e594afcab73cd7422eff211c7c2143dadddf3afe9cc2f96d71ba650fe"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 68.988,
+          "cpu_ms": 68.72,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section README.md 3",
+          "command_cost": {
+            "bytes": 55,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 466,
+            "o200k_base": 147,
+            "cl100k_base": 147
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "882f75123dfbdf3ac29d62fad808e1bf16e6b384b0c07c4b291627fd310cc8f3"
+        }
+      ]
+    },
+    {
+      "project": "pydantic",
+      "trial": 0,
+      "tree": "f97f82510f674faaf01e4a816f16f4d1a5f29310",
+      "counts": {
+        "files": 285,
+        "docs": 360,
+        "logs": 0,
+        "doc_files": 5
+      },
+      "instruction": {
+        "bytes": 310,
+        "o200k_base": 79,
+        "cl100k_base": 79
+      },
+      "db_bytes": 774144,
+      "initial_sync_ms": 57.31,
+      "rows": [
+        {
+          "phase": "setup",
+          "method": "zt",
+          "step": 0,
+          "wall_ms": 136.296,
+          "cpu_ms": 135.825,
+          "status": 0,
+          "command": "python3 -I ../zt.pyz setup --mode advisory",
+          "command_cost": {
+            "bytes": 42,
+            "o200k_base": 12,
+            "cl100k_base": 12
+          },
+          "output": {
+            "bytes": 1308,
+            "o200k_base": 426,
+            "cl100k_base": 423
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "c8df335b1712158ff63cc1597d04a3369546874a52895a3083c0aeaa7c910910"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 66.0,
+          "cpu_ms": 65.565,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search '#11698' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 78,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 216,
+            "o200k_base": 61,
+            "cl100k_base": 59
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "3378e8eec118bb325483c17543efe84f49768e32d472a333c06c1c16dae4ca8f"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 80.329,
+          "cpu_ms": 79.876,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section HISTORY.md 17",
+          "command_cost": {
+            "bytes": 57,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 490,
+            "o200k_base": 171,
+            "cl100k_base": 169
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "b922979f875a4ba8d24620e8fad868849a4d3007c8bd15aac54cef12b2985f3e"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 8.293,
+          "cpu_ms": 11.46,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' '#11698' .",
+          "command_cost": {
+            "bytes": 30,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 146,
+            "o200k_base": 40,
+            "cl100k_base": 39
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "16eb12af9744dcfa2098cd5b6eb77e47475f4fe001a5c9c9c44d0edcc54ddeb3"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 2.83,
+          "cpu_ms": 1.513,
+          "status": 0,
+          "command": "awk -v n=71 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./HISTORY.md",
+          "command_cost": {
+            "bytes": 92,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "output": {
+            "bytes": 143,
+            "o200k_base": 38,
+            "cl100k_base": 36
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "0eca895a09f0d04d5019fb3183903a8fd8def46166f41492504765df51cad9aa"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 5.312,
+          "cpu_ms": 6.69,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' '#11666' .",
+          "command_cost": {
+            "bytes": 30,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 164,
+            "o200k_base": 48,
+            "cl100k_base": 47
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "c8772465300dd25ab4c3c4fc0eaa0064b749903f9d827ca9d0025750c989081f"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 2.526,
+          "cpu_ms": 1.269,
+          "status": 0,
+          "command": "awk -v n=82 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./HISTORY.md",
+          "command_cost": {
+            "bytes": 92,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "output": {
+            "bytes": 940,
+            "o200k_base": 275,
+            "cl100k_base": 267
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "ae849cedb909d89158671521977f64dd7ffa7f28fcce9ca54fd1af7ebd5e7547"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 90.678,
+          "cpu_ms": 90.472,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search '#11666' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 78,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 234,
+            "o200k_base": 69,
+            "cl100k_base": 67
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "404501df7a90df2988bde069af2ac885b9a1f916fd84b08df25d2d501b7cecea"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 77.914,
+          "cpu_ms": 77.573,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section HISTORY.md 20",
+          "command_cost": {
+            "bytes": 57,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 1293,
+            "o200k_base": 414,
+            "cl100k_base": 406
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "6126eb08ff36e2b8cf55ba42d19252e3c780a1605146a248f0553559ae9f176a"
+        }
+      ]
+    },
+    {
+      "project": "httpx",
+      "trial": 1,
+      "tree": "f4cad66013ad708bc9614d64f255663a349e55bd",
+      "counts": {
+        "files": 70,
+        "docs": 202,
+        "logs": 0,
+        "doc_files": 4
+      },
+      "instruction": {
+        "bytes": 310,
+        "o200k_base": 79,
+        "cl100k_base": 79
+      },
+      "db_bytes": 274432,
+      "initial_sync_ms": 19.81,
+      "rows": [
+        {
+          "phase": "setup",
+          "method": "zt",
+          "step": 0,
+          "wall_ms": 91.603,
+          "cpu_ms": 91.487,
+          "status": 0,
+          "command": "python3 -I ../zt.pyz setup --mode advisory",
+          "command_cost": {
+            "bytes": 42,
+            "o200k_base": 12,
+            "cl100k_base": 12
+          },
+          "output": {
+            "bytes": 1301,
+            "o200k_base": 430,
+            "cl100k_base": 427
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "4b53cb3fdd2aacd2e8eb720a646bd65a2c944a567db0aa2e8f962e80f10c6c9e"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 10.497,
+          "cpu_ms": 12.891,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' '#3023' .",
+          "command_cost": {
+            "bytes": 29,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 93,
+            "o200k_base": 23,
+            "cl100k_base": 23
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "6b3be0acb0c06036ef47139d90f1b04e88d66d0c7768a4ca4488cbd7ae4b51c7"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 1.336,
+          "cpu_ms": 1.124,
+          "status": 0,
+          "command": "awk -v n=62 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./CHANGELOG.md",
+          "command_cost": {
+            "bytes": 94,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "output": {
+            "bytes": 138,
+            "o200k_base": 34,
+            "cl100k_base": 34
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "f8354de7ca8be556a92fb7da66c164f132a027874097c978dc93256d7472f7b2"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 77.226,
+          "cpu_ms": 77.022,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search '#3023' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 77,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 163,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "63567bbcbada680fc0b2cb7b77a7a8016fa4b8893dccac58a690366e66a0e5a8"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 74.783,
+          "cpu_ms": 74.407,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section CHANGELOG.md 10",
+          "command_cost": {
+            "bytes": 59,
+            "o200k_base": 20,
+            "cl100k_base": 20
+          },
+          "output": {
+            "bytes": 491,
+            "o200k_base": 159,
+            "cl100k_base": 159
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "907dd18039cad2c082415e0910711aabc31d717fd716a818fcf743f9cd3311d7"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 72.558,
+          "cpu_ms": 71.895,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search '#2852' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 77,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 191,
+            "o200k_base": 53,
+            "cl100k_base": 52
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "78844da8e68bb032efe2c9bd784fb022a1cc609b31b13a1d4c7aa833398d3db2"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 66.234,
+          "cpu_ms": 65.779,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section CHANGELOG.md 19",
+          "command_cost": {
+            "bytes": 59,
+            "o200k_base": 20,
+            "cl100k_base": 20
+          },
+          "output": {
+            "bytes": 466,
+            "o200k_base": 153,
+            "cl100k_base": 153
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "88743ab206d5d8d7ef3f8154c68e0384524e1db5671ac9719c348f9e8a1d55b5"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 6.966,
+          "cpu_ms": 7.97,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' '#2852' .",
+          "command_cost": {
+            "bytes": 29,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 121,
+            "o200k_base": 32,
+            "cl100k_base": 32
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "cc755918a7839570510fd1edf77dc9ffc1fcdb3900479b9e76f0813ec7f4dfba"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 2.684,
+          "cpu_ms": 1.394,
+          "status": 0,
+          "command": "awk -v n=98 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./CHANGELOG.md",
+          "command_cost": {
+            "bytes": 94,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "output": {
+            "bytes": 115,
+            "o200k_base": 29,
+            "cl100k_base": 29
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "beb75b26150cd64d817b8c35fa68a812b43312403a056a36a9b883f61e95b9e8"
+        }
+      ]
+    },
+    {
+      "project": "pip",
+      "trial": 1,
+      "tree": "d7697d1a06a276fbd9f7aa2af824f8834df236ca",
+      "counts": {
+        "files": 572,
+        "docs": 471,
+        "logs": 0,
+        "doc_files": 129
+      },
+      "instruction": {
+        "bytes": 310,
+        "o200k_base": 79,
+        "cl100k_base": 79
+      },
+      "db_bytes": 1724416,
+      "initial_sync_ms": 122.49,
+      "rows": [
+        {
+          "phase": "setup",
+          "method": "zt",
+          "step": 0,
+          "wall_ms": 217.19,
+          "cpu_ms": 216.881,
+          "status": 0,
+          "command": "python3 -I ../zt.pyz setup --mode advisory",
+          "command_cost": {
+            "bytes": 42,
+            "o200k_base": 12,
+            "cl100k_base": 12
+          },
+          "output": {
+            "bytes": 1342,
+            "o200k_base": 439,
+            "cl100k_base": 436
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "69ead9ae44e552942ce8cfe6eab344b2b7ebd04b324a1d7fb489cf1906868b5b"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 5.357,
+          "cpu_ms": 8.809,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' 'exceed its search depth' .",
+          "command_cost": {
+            "bytes": 47,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 126,
+            "o200k_base": 24,
+            "cl100k_base": 24
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "0720755c83ae6d3de13c4e96859beac0b45b88ebbf2bbf6590c8d399e534e9ac"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 1.74,
+          "cpu_ms": 1.387,
+          "status": 0,
+          "command": "awk -v n=303 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./docs/html/topics/dependency-resolution.md",
+          "command_cost": {
+            "bytes": 124,
+            "o200k_base": 48,
+            "cl100k_base": 47
+          },
+          "output": {
+            "bytes": 347,
+            "o200k_base": 63,
+            "cl100k_base": 63
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "5f06a8422ed8124ddead1989060843a686b71c08c102f70c62e9b99f3741d325"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 76.421,
+          "cpu_ms": 76.199,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search 'exceed its search depth' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 95,
+            "o200k_base": 30,
+            "cl100k_base": 30
+          },
+          "output": {
+            "bytes": 196,
+            "o200k_base": 43,
+            "cl100k_base": 42
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "4e7e2f94e4bfdb57cbe536372b35c57402261ea6a9c6eb1c51a6a5ea52cf7986"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 83.735,
+          "cpu_ms": 83.5,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section docs/html/topics/dependency-resolution.md 14",
+          "command_cost": {
+            "bytes": 88,
+            "o200k_base": 24,
+            "cl100k_base": 24
+          },
+          "output": {
+            "bytes": 776,
+            "o200k_base": 185,
+            "cl100k_base": 185
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "71b519097973178080d58fa297fc8031c31436ab1817ca06b513263d9d864ed9"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 70.955,
+          "cpu_ms": 70.81,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search 'changes by redistributors' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 97,
+            "o200k_base": 29,
+            "cl100k_base": 29
+          },
+          "output": {
+            "bytes": 164,
+            "o200k_base": 43,
+            "cl100k_base": 41
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "f7d31534db672903856e7dae4162baf931a8256ae63686c73f4e3d3168dd6200"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 63.753,
+          "cpu_ms": 62.669,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section docs/html/development/issue-triage.md 11",
+          "command_cost": {
+            "bytes": 84,
+            "o200k_base": 27,
+            "cl100k_base": 26
+          },
+          "output": {
+            "bytes": 1826,
+            "o200k_base": 493,
+            "cl100k_base": 488
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "562fb3bae0f14e39862d9f1938f54333090dd19cde73f494410e918d125a7612"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 15.001,
+          "cpu_ms": 18.473,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' 'changes by redistributors' .",
+          "command_cost": {
+            "bytes": 49,
+            "o200k_base": 18,
+            "cl100k_base": 18
+          },
+          "output": {
+            "bytes": 94,
+            "o200k_base": 24,
+            "cl100k_base": 23
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "f040806c6050fb27121b65ee89f2fafd3bb01c4ecc298a0153e41750e5902cb3"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 2.539,
+          "cpu_ms": 1.214,
+          "status": 0,
+          "command": "awk -v n=306 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./docs/html/development/issue-triage.md",
+          "command_cost": {
+            "bytes": 120,
+            "o200k_base": 51,
+            "cl100k_base": 49
+          },
+          "output": {
+            "bytes": 1354,
+            "o200k_base": 328,
+            "cl100k_base": 330
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "6785543335af965d5364bcaf66cea2688e3c0f33377ecec7d87fc9cdf0d47717"
+        }
+      ]
+    },
+    {
+      "project": "mkdocs",
+      "trial": 1,
+      "tree": "7e760e8b29522cf75f938a26935a6047742951c2",
+      "counts": {
+        "files": 264,
+        "docs": 77,
+        "logs": 0,
+        "doc_files": 18
+      },
+      "instruction": {
+        "bytes": 310,
+        "o200k_base": 79,
+        "cl100k_base": 79
+      },
+      "db_bytes": 237568,
+      "initial_sync_ms": 44.37,
+      "rows": [
+        {
+          "phase": "setup",
+          "method": "zt",
+          "step": 0,
+          "wall_ms": 118.43,
+          "cpu_ms": 118.113,
+          "status": 0,
+          "command": "python3 -I ../zt.pyz setup --mode advisory",
+          "command_cost": {
+            "bytes": 42,
+            "o200k_base": 12,
+            "cl100k_base": 12
+          },
+          "output": {
+            "bytes": 1279,
+            "o200k_base": 421,
+            "cl100k_base": 418
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "31a5f91b864c33d4c540f521651619f3a3b1e64411b0394bc82739abff54fbce"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 7.665,
+          "cpu_ms": 14.741,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' 'issue trackers' .",
+          "command_cost": {
+            "bytes": 38,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 91,
+            "o200k_base": 21,
+            "cl100k_base": 22
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "b222b8f18d62e4288e3358816e94989913d3ea846ca3b7b7204d00909841fc43"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 2.687,
+          "cpu_ms": 1.385,
+          "status": 0,
+          "command": "awk -v n=57 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./README.md",
+          "command_cost": {
+            "bytes": 91,
+            "o200k_base": 43,
+            "cl100k_base": 42
+          },
+          "output": {
+            "bytes": 1080,
+            "o200k_base": 310,
+            "cl100k_base": 304
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "2cfe7786eb23f820144c5fdc8e19062378625f98dbf2519cd514afba9e0dc1e6"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 71.412,
+          "cpu_ms": 71.218,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search 'issue trackers' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 86,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 160,
+            "o200k_base": 40,
+            "cl100k_base": 40
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "736390d0ba9f16fbb085f0b85337da5559ca1ca1d7c0b69e20de1a5f82ff240a"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 62.933,
+          "cpu_ms": 62.662,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section README.md 5",
+          "command_cost": {
+            "bytes": 55,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 1434,
+            "o200k_base": 438,
+            "cl100k_base": 433
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "9c4027300fad1eb7cd68a7eef15bf57d47e89b34c9ade1bce5d1aa0159a56176"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 65.647,
+          "cpu_ms": 65.198,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search 'Catalog of third-party plugins' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 102,
+            "o200k_base": 30,
+            "cl100k_base": 30
+          },
+          "output": {
+            "bytes": 148,
+            "o200k_base": 40,
+            "cl100k_base": 39
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "fdec2f9e594afcab73cd7422eff211c7c2143dadddf3afe9cc2f96d71ba650fe"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 77.048,
+          "cpu_ms": 76.788,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section README.md 3",
+          "command_cost": {
+            "bytes": 55,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 466,
+            "o200k_base": 147,
+            "cl100k_base": 147
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "882f75123dfbdf3ac29d62fad808e1bf16e6b384b0c07c4b291627fd310cc8f3"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 6.464,
+          "cpu_ms": 9.572,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' 'Catalog of third-party plugins' .",
+          "command_cost": {
+            "bytes": 54,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 79,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "b9163f620798893501934d2aead812e2b3668373952c8c51a8a719361fa8258c"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 1.377,
+          "cpu_ms": 1.094,
+          "status": 0,
+          "command": "awk -v n=47 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./README.md",
+          "command_cost": {
+            "bytes": 91,
+            "o200k_base": 43,
+            "cl100k_base": 42
+          },
+          "output": {
+            "bytes": 150,
+            "o200k_base": 35,
+            "cl100k_base": 34
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "6bca040dd72bc4a246e149a592dad57d48eb2545d84529cba0a8cd1674972659"
+        }
+      ]
+    },
+    {
+      "project": "pydantic",
+      "trial": 1,
+      "tree": "f97f82510f674faaf01e4a816f16f4d1a5f29310",
+      "counts": {
+        "files": 285,
+        "docs": 360,
+        "logs": 0,
+        "doc_files": 5
+      },
+      "instruction": {
+        "bytes": 310,
+        "o200k_base": 79,
+        "cl100k_base": 79
+      },
+      "db_bytes": 774144,
+      "initial_sync_ms": 59.15,
+      "rows": [
+        {
+          "phase": "setup",
+          "method": "zt",
+          "step": 0,
+          "wall_ms": 163.615,
+          "cpu_ms": 163.427,
+          "status": 0,
+          "command": "python3 -I ../zt.pyz setup --mode advisory",
+          "command_cost": {
+            "bytes": 42,
+            "o200k_base": 12,
+            "cl100k_base": 12
+          },
+          "output": {
+            "bytes": 1308,
+            "o200k_base": 431,
+            "cl100k_base": 428
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "9c86b92a49bffa6412fc9acfab75d9a3f598cb853122fe0c121ec21ec9cfaf20"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 8.27,
+          "cpu_ms": 12.172,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' '#11698' .",
+          "command_cost": {
+            "bytes": 30,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 146,
+            "o200k_base": 40,
+            "cl100k_base": 39
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "16eb12af9744dcfa2098cd5b6eb77e47475f4fe001a5c9c9c44d0edcc54ddeb3"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 1.545,
+          "cpu_ms": 0.0,
+          "status": 0,
+          "command": "awk -v n=71 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./HISTORY.md",
+          "command_cost": {
+            "bytes": 92,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "output": {
+            "bytes": 143,
+            "o200k_base": 38,
+            "cl100k_base": 36
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "0eca895a09f0d04d5019fb3183903a8fd8def46166f41492504765df51cad9aa"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 67.269,
+          "cpu_ms": 66.902,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search '#11698' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 78,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 216,
+            "o200k_base": 61,
+            "cl100k_base": 59
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "3378e8eec118bb325483c17543efe84f49768e32d472a333c06c1c16dae4ca8f"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 71.64,
+          "cpu_ms": 71.267,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section HISTORY.md 17",
+          "command_cost": {
+            "bytes": 57,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 490,
+            "o200k_base": 171,
+            "cl100k_base": 169
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "b922979f875a4ba8d24620e8fad868849a4d3007c8bd15aac54cef12b2985f3e"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 68.479,
+          "cpu_ms": 68.197,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search '#11666' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 78,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 234,
+            "o200k_base": 69,
+            "cl100k_base": 67
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "404501df7a90df2988bde069af2ac885b9a1f916fd84b08df25d2d501b7cecea"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 74.197,
+          "cpu_ms": 73.877,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section HISTORY.md 20",
+          "command_cost": {
+            "bytes": 57,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 1293,
+            "o200k_base": 414,
+            "cl100k_base": 406
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "6126eb08ff36e2b8cf55ba42d19252e3c780a1605146a248f0553559ae9f176a"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 7.717,
+          "cpu_ms": 13.282,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' '#11666' .",
+          "command_cost": {
+            "bytes": 30,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 164,
+            "o200k_base": 48,
+            "cl100k_base": 47
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "c8772465300dd25ab4c3c4fc0eaa0064b749903f9d827ca9d0025750c989081f"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 2.786,
+          "cpu_ms": 1.403,
+          "status": 0,
+          "command": "awk -v n=82 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./HISTORY.md",
+          "command_cost": {
+            "bytes": 92,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "output": {
+            "bytes": 940,
+            "o200k_base": 275,
+            "cl100k_base": 267
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "ae849cedb909d89158671521977f64dd7ffa7f28fcce9ca54fd1af7ebd5e7547"
+        }
+      ]
+    },
+    {
+      "project": "httpx",
+      "trial": 2,
+      "tree": "f4cad66013ad708bc9614d64f255663a349e55bd",
+      "counts": {
+        "files": 70,
+        "docs": 202,
+        "logs": 0,
+        "doc_files": 4
+      },
+      "instruction": {
+        "bytes": 310,
+        "o200k_base": 79,
+        "cl100k_base": 79
+      },
+      "db_bytes": 274432,
+      "initial_sync_ms": 23.61,
+      "rows": [
+        {
+          "phase": "setup",
+          "method": "zt",
+          "step": 0,
+          "wall_ms": 109.214,
+          "cpu_ms": 108.908,
+          "status": 0,
+          "command": "python3 -I ../zt.pyz setup --mode advisory",
+          "command_cost": {
+            "bytes": 42,
+            "o200k_base": 12,
+            "cl100k_base": 12
+          },
+          "output": {
+            "bytes": 1301,
+            "o200k_base": 427,
+            "cl100k_base": 424
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "fbc00803bdf692bb89c95278e5f7b399b22ff010b767e3c25d6d8fe66b3850f8"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 67.788,
+          "cpu_ms": 67.487,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search '#3023' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 77,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 163,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "63567bbcbada680fc0b2cb7b77a7a8016fa4b8893dccac58a690366e66a0e5a8"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 73.064,
+          "cpu_ms": 72.625,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section CHANGELOG.md 10",
+          "command_cost": {
+            "bytes": 59,
+            "o200k_base": 20,
+            "cl100k_base": 20
+          },
+          "output": {
+            "bytes": 491,
+            "o200k_base": 159,
+            "cl100k_base": 159
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "907dd18039cad2c082415e0910711aabc31d717fd716a818fcf743f9cd3311d7"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 5.888,
+          "cpu_ms": 8.806,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' '#3023' .",
+          "command_cost": {
+            "bytes": 29,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 93,
+            "o200k_base": 23,
+            "cl100k_base": 23
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "6b3be0acb0c06036ef47139d90f1b04e88d66d0c7768a4ca4488cbd7ae4b51c7"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 2.807,
+          "cpu_ms": 1.47,
+          "status": 0,
+          "command": "awk -v n=62 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./CHANGELOG.md",
+          "command_cost": {
+            "bytes": 94,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "output": {
+            "bytes": 138,
+            "o200k_base": 34,
+            "cl100k_base": 34
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "f8354de7ca8be556a92fb7da66c164f132a027874097c978dc93256d7472f7b2"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 4.912,
+          "cpu_ms": 6.513,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' '#2852' .",
+          "command_cost": {
+            "bytes": 29,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 121,
+            "o200k_base": 32,
+            "cl100k_base": 32
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "cc755918a7839570510fd1edf77dc9ffc1fcdb3900479b9e76f0813ec7f4dfba"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 1.526,
+          "cpu_ms": 1.33,
+          "status": 0,
+          "command": "awk -v n=98 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./CHANGELOG.md",
+          "command_cost": {
+            "bytes": 94,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "output": {
+            "bytes": 115,
+            "o200k_base": 29,
+            "cl100k_base": 29
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "beb75b26150cd64d817b8c35fa68a812b43312403a056a36a9b883f61e95b9e8"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 86.644,
+          "cpu_ms": 86.447,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search '#2852' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 77,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 191,
+            "o200k_base": 53,
+            "cl100k_base": 52
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "78844da8e68bb032efe2c9bd784fb022a1cc609b31b13a1d4c7aa833398d3db2"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 96.543,
+          "cpu_ms": 96.089,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section CHANGELOG.md 19",
+          "command_cost": {
+            "bytes": 59,
+            "o200k_base": 20,
+            "cl100k_base": 20
+          },
+          "output": {
+            "bytes": 466,
+            "o200k_base": 153,
+            "cl100k_base": 153
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "88743ab206d5d8d7ef3f8154c68e0384524e1db5671ac9719c348f9e8a1d55b5"
+        }
+      ]
+    },
+    {
+      "project": "pip",
+      "trial": 2,
+      "tree": "d7697d1a06a276fbd9f7aa2af824f8834df236ca",
+      "counts": {
+        "files": 572,
+        "docs": 471,
+        "logs": 0,
+        "doc_files": 129
+      },
+      "instruction": {
+        "bytes": 310,
+        "o200k_base": 79,
+        "cl100k_base": 79
+      },
+      "db_bytes": 1724416,
+      "initial_sync_ms": 140.33,
+      "rows": [
+        {
+          "phase": "setup",
+          "method": "zt",
+          "step": 0,
+          "wall_ms": 238.067,
+          "cpu_ms": 235.491,
+          "status": 0,
+          "command": "python3 -I ../zt.pyz setup --mode advisory",
+          "command_cost": {
+            "bytes": 42,
+            "o200k_base": 12,
+            "cl100k_base": 12
+          },
+          "output": {
+            "bytes": 1342,
+            "o200k_base": 440,
+            "cl100k_base": 437
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "d17c8931e64f7642a4edad4e327d107972a082748536d38a1e6c82d999163687"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 85.672,
+          "cpu_ms": 84.316,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search 'exceed its search depth' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 95,
+            "o200k_base": 30,
+            "cl100k_base": 30
+          },
+          "output": {
+            "bytes": 196,
+            "o200k_base": 43,
+            "cl100k_base": 42
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "4e7e2f94e4bfdb57cbe536372b35c57402261ea6a9c6eb1c51a6a5ea52cf7986"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 69.425,
+          "cpu_ms": 68.021,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section docs/html/topics/dependency-resolution.md 14",
+          "command_cost": {
+            "bytes": 88,
+            "o200k_base": 24,
+            "cl100k_base": 24
+          },
+          "output": {
+            "bytes": 776,
+            "o200k_base": 185,
+            "cl100k_base": 185
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "71b519097973178080d58fa297fc8031c31436ab1817ca06b513263d9d864ed9"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 7.655,
+          "cpu_ms": 15.494,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' 'exceed its search depth' .",
+          "command_cost": {
+            "bytes": 47,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 126,
+            "o200k_base": 24,
+            "cl100k_base": 24
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "0720755c83ae6d3de13c4e96859beac0b45b88ebbf2bbf6590c8d399e534e9ac"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 1.64,
+          "cpu_ms": 1.252,
+          "status": 0,
+          "command": "awk -v n=303 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./docs/html/topics/dependency-resolution.md",
+          "command_cost": {
+            "bytes": 124,
+            "o200k_base": 48,
+            "cl100k_base": 47
+          },
+          "output": {
+            "bytes": 347,
+            "o200k_base": 63,
+            "cl100k_base": 63
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "5f06a8422ed8124ddead1989060843a686b71c08c102f70c62e9b99f3741d325"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 7.106,
+          "cpu_ms": 10.271,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' 'changes by redistributors' .",
+          "command_cost": {
+            "bytes": 49,
+            "o200k_base": 18,
+            "cl100k_base": 18
+          },
+          "output": {
+            "bytes": 94,
+            "o200k_base": 24,
+            "cl100k_base": 23
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "f040806c6050fb27121b65ee89f2fafd3bb01c4ecc298a0153e41750e5902cb3"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 1.481,
+          "cpu_ms": 1.207,
+          "status": 0,
+          "command": "awk -v n=306 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./docs/html/development/issue-triage.md",
+          "command_cost": {
+            "bytes": 120,
+            "o200k_base": 51,
+            "cl100k_base": 49
+          },
+          "output": {
+            "bytes": 1354,
+            "o200k_base": 328,
+            "cl100k_base": 330
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "6785543335af965d5364bcaf66cea2688e3c0f33377ecec7d87fc9cdf0d47717"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 70.712,
+          "cpu_ms": 69.355,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search 'changes by redistributors' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 97,
+            "o200k_base": 29,
+            "cl100k_base": 29
+          },
+          "output": {
+            "bytes": 164,
+            "o200k_base": 43,
+            "cl100k_base": 41
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "f7d31534db672903856e7dae4162baf931a8256ae63686c73f4e3d3168dd6200"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 75.267,
+          "cpu_ms": 74.954,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section docs/html/development/issue-triage.md 11",
+          "command_cost": {
+            "bytes": 84,
+            "o200k_base": 27,
+            "cl100k_base": 26
+          },
+          "output": {
+            "bytes": 1826,
+            "o200k_base": 493,
+            "cl100k_base": 488
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "562fb3bae0f14e39862d9f1938f54333090dd19cde73f494410e918d125a7612"
+        }
+      ]
+    },
+    {
+      "project": "mkdocs",
+      "trial": 2,
+      "tree": "7e760e8b29522cf75f938a26935a6047742951c2",
+      "counts": {
+        "files": 264,
+        "docs": 77,
+        "logs": 0,
+        "doc_files": 18
+      },
+      "instruction": {
+        "bytes": 310,
+        "o200k_base": 79,
+        "cl100k_base": 79
+      },
+      "db_bytes": 237568,
+      "initial_sync_ms": 41.13,
+      "rows": [
+        {
+          "phase": "setup",
+          "method": "zt",
+          "step": 0,
+          "wall_ms": 116.324,
+          "cpu_ms": 115.024,
+          "status": 0,
+          "command": "python3 -I ../zt.pyz setup --mode advisory",
+          "command_cost": {
+            "bytes": 42,
+            "o200k_base": 12,
+            "cl100k_base": 12
+          },
+          "output": {
+            "bytes": 1279,
+            "o200k_base": 418,
+            "cl100k_base": 415
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "9e58ccdb52c280b876ccb0c24432a8a7598f034018e1fa4577c7223d5e163913"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 90.116,
+          "cpu_ms": 89.607,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search 'issue trackers' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 86,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 160,
+            "o200k_base": 40,
+            "cl100k_base": 40
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "736390d0ba9f16fbb085f0b85337da5559ca1ca1d7c0b69e20de1a5f82ff240a"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 78.233,
+          "cpu_ms": 76.834,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section README.md 5",
+          "command_cost": {
+            "bytes": 55,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 1434,
+            "o200k_base": 438,
+            "cl100k_base": 433
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "9c4027300fad1eb7cd68a7eef15bf57d47e89b34c9ade1bce5d1aa0159a56176"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 10.877,
+          "cpu_ms": 16.421,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' 'issue trackers' .",
+          "command_cost": {
+            "bytes": 38,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 91,
+            "o200k_base": 21,
+            "cl100k_base": 22
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "b222b8f18d62e4288e3358816e94989913d3ea846ca3b7b7204d00909841fc43"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 1.705,
+          "cpu_ms": 1.209,
+          "status": 0,
+          "command": "awk -v n=57 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./README.md",
+          "command_cost": {
+            "bytes": 91,
+            "o200k_base": 43,
+            "cl100k_base": 42
+          },
+          "output": {
+            "bytes": 1080,
+            "o200k_base": 310,
+            "cl100k_base": 304
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "2cfe7786eb23f820144c5fdc8e19062378625f98dbf2519cd514afba9e0dc1e6"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 9.208,
+          "cpu_ms": 23.453,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' 'Catalog of third-party plugins' .",
+          "command_cost": {
+            "bytes": 54,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 79,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "b9163f620798893501934d2aead812e2b3668373952c8c51a8a719361fa8258c"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 1.585,
+          "cpu_ms": 1.285,
+          "status": 0,
+          "command": "awk -v n=47 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./README.md",
+          "command_cost": {
+            "bytes": 91,
+            "o200k_base": 43,
+            "cl100k_base": 42
+          },
+          "output": {
+            "bytes": 150,
+            "o200k_base": 35,
+            "cl100k_base": 34
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "6bca040dd72bc4a246e149a592dad57d48eb2545d84529cba0a8cd1674972659"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 79.753,
+          "cpu_ms": 78.042,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search 'Catalog of third-party plugins' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 102,
+            "o200k_base": 30,
+            "cl100k_base": 30
+          },
+          "output": {
+            "bytes": 148,
+            "o200k_base": 40,
+            "cl100k_base": 39
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "fdec2f9e594afcab73cd7422eff211c7c2143dadddf3afe9cc2f96d71ba650fe"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 79.66,
+          "cpu_ms": 78.298,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section README.md 3",
+          "command_cost": {
+            "bytes": 55,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 466,
+            "o200k_base": 147,
+            "cl100k_base": 147
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "882f75123dfbdf3ac29d62fad808e1bf16e6b384b0c07c4b291627fd310cc8f3"
+        }
+      ]
+    },
+    {
+      "project": "pydantic",
+      "trial": 2,
+      "tree": "f97f82510f674faaf01e4a816f16f4d1a5f29310",
+      "counts": {
+        "files": 285,
+        "docs": 360,
+        "logs": 0,
+        "doc_files": 5
+      },
+      "instruction": {
+        "bytes": 310,
+        "o200k_base": 79,
+        "cl100k_base": 79
+      },
+      "db_bytes": 774144,
+      "initial_sync_ms": 63.12,
+      "rows": [
+        {
+          "phase": "setup",
+          "method": "zt",
+          "step": 0,
+          "wall_ms": 189.106,
+          "cpu_ms": 188.941,
+          "status": 0,
+          "command": "python3 -I ../zt.pyz setup --mode advisory",
+          "command_cost": {
+            "bytes": 42,
+            "o200k_base": 12,
+            "cl100k_base": 12
+          },
+          "output": {
+            "bytes": 1308,
+            "o200k_base": 430,
+            "cl100k_base": 426
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "855c1132528d1e76a52a1cca7fc450cc2d5f274b3187d8ad92046910a48f18d0"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 75.849,
+          "cpu_ms": 74.376,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search '#11698' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 78,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 216,
+            "o200k_base": 61,
+            "cl100k_base": 59
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "3378e8eec118bb325483c17543efe84f49768e32d472a333c06c1c16dae4ca8f"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 85.306,
+          "cpu_ms": 84.795,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section HISTORY.md 17",
+          "command_cost": {
+            "bytes": 57,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 490,
+            "o200k_base": 171,
+            "cl100k_base": 169
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "b922979f875a4ba8d24620e8fad868849a4d3007c8bd15aac54cef12b2985f3e"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 15.429,
+          "cpu_ms": 19.868,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' '#11698' .",
+          "command_cost": {
+            "bytes": 30,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 146,
+            "o200k_base": 40,
+            "cl100k_base": 39
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "16eb12af9744dcfa2098cd5b6eb77e47475f4fe001a5c9c9c44d0edcc54ddeb3"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 1.512,
+          "cpu_ms": 1.213,
+          "status": 0,
+          "command": "awk -v n=71 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./HISTORY.md",
+          "command_cost": {
+            "bytes": 92,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "output": {
+            "bytes": 143,
+            "o200k_base": 38,
+            "cl100k_base": 36
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "0eca895a09f0d04d5019fb3183903a8fd8def46166f41492504765df51cad9aa"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 8.078,
+          "cpu_ms": 11.418,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' '#11666' .",
+          "command_cost": {
+            "bytes": 30,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 164,
+            "o200k_base": 48,
+            "cl100k_base": 47
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "c8772465300dd25ab4c3c4fc0eaa0064b749903f9d827ca9d0025750c989081f"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 1.617,
+          "cpu_ms": 1.316,
+          "status": 0,
+          "command": "awk -v n=82 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./HISTORY.md",
+          "command_cost": {
+            "bytes": 92,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "output": {
+            "bytes": 940,
+            "o200k_base": 275,
+            "cl100k_base": 267
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "ae849cedb909d89158671521977f64dd7ffa7f28fcce9ca54fd1af7ebd5e7547"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 85.799,
+          "cpu_ms": 85.073,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search '#11666' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 78,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 234,
+            "o200k_base": 69,
+            "cl100k_base": 67
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "404501df7a90df2988bde069af2ac885b9a1f916fd84b08df25d2d501b7cecea"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 75.662,
+          "cpu_ms": 75.378,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section HISTORY.md 20",
+          "command_cost": {
+            "bytes": 57,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 1293,
+            "o200k_base": 414,
+            "cl100k_base": 406
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "6126eb08ff36e2b8cf55ba42d19252e3c780a1605146a248f0553559ae9f176a"
+        }
+      ]
+    },
+    {
+      "project": "httpx",
+      "trial": 3,
+      "tree": "f4cad66013ad708bc9614d64f255663a349e55bd",
+      "counts": {
+        "files": 70,
+        "docs": 202,
+        "logs": 0,
+        "doc_files": 4
+      },
+      "instruction": {
+        "bytes": 310,
+        "o200k_base": 79,
+        "cl100k_base": 79
+      },
+      "db_bytes": 274432,
+      "initial_sync_ms": 19.31,
+      "rows": [
+        {
+          "phase": "setup",
+          "method": "zt",
+          "step": 0,
+          "wall_ms": 95.411,
+          "cpu_ms": 94.845,
+          "status": 0,
+          "command": "python3 -I ../zt.pyz setup --mode advisory",
+          "command_cost": {
+            "bytes": 42,
+            "o200k_base": 12,
+            "cl100k_base": 12
+          },
+          "output": {
+            "bytes": 1301,
+            "o200k_base": 431,
+            "cl100k_base": 428
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "3b11bacc1f39948a0246e1ae159c42ea76b2ddf53dcf4d56e57ebad9ebf25e47"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 5.3,
+          "cpu_ms": 8.151,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' '#3023' .",
+          "command_cost": {
+            "bytes": 29,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 93,
+            "o200k_base": 23,
+            "cl100k_base": 23
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "6b3be0acb0c06036ef47139d90f1b04e88d66d0c7768a4ca4488cbd7ae4b51c7"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 2.394,
+          "cpu_ms": 1.199,
+          "status": 0,
+          "command": "awk -v n=62 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./CHANGELOG.md",
+          "command_cost": {
+            "bytes": 94,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "output": {
+            "bytes": 138,
+            "o200k_base": 34,
+            "cl100k_base": 34
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "f8354de7ca8be556a92fb7da66c164f132a027874097c978dc93256d7472f7b2"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 72.407,
+          "cpu_ms": 72.199,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search '#3023' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 77,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 163,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "63567bbcbada680fc0b2cb7b77a7a8016fa4b8893dccac58a690366e66a0e5a8"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 113.261,
+          "cpu_ms": 113.158,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section CHANGELOG.md 10",
+          "command_cost": {
+            "bytes": 59,
+            "o200k_base": 20,
+            "cl100k_base": 20
+          },
+          "output": {
+            "bytes": 491,
+            "o200k_base": 159,
+            "cl100k_base": 159
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "907dd18039cad2c082415e0910711aabc31d717fd716a818fcf743f9cd3311d7"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 80.887,
+          "cpu_ms": 80.652,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search '#2852' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 77,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 191,
+            "o200k_base": 53,
+            "cl100k_base": 52
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "78844da8e68bb032efe2c9bd784fb022a1cc609b31b13a1d4c7aa833398d3db2"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 67.08,
+          "cpu_ms": 66.861,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section CHANGELOG.md 19",
+          "command_cost": {
+            "bytes": 59,
+            "o200k_base": 20,
+            "cl100k_base": 20
+          },
+          "output": {
+            "bytes": 466,
+            "o200k_base": 153,
+            "cl100k_base": 153
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "88743ab206d5d8d7ef3f8154c68e0384524e1db5671ac9719c348f9e8a1d55b5"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 5.185,
+          "cpu_ms": 7.329,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' '#2852' .",
+          "command_cost": {
+            "bytes": 29,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 121,
+            "o200k_base": 32,
+            "cl100k_base": 32
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "cc755918a7839570510fd1edf77dc9ffc1fcdb3900479b9e76f0813ec7f4dfba"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 3.524,
+          "cpu_ms": 1.658,
+          "status": 0,
+          "command": "awk -v n=98 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./CHANGELOG.md",
+          "command_cost": {
+            "bytes": 94,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "output": {
+            "bytes": 115,
+            "o200k_base": 29,
+            "cl100k_base": 29
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "beb75b26150cd64d817b8c35fa68a812b43312403a056a36a9b883f61e95b9e8"
+        }
+      ]
+    },
+    {
+      "project": "pip",
+      "trial": 3,
+      "tree": "d7697d1a06a276fbd9f7aa2af824f8834df236ca",
+      "counts": {
+        "files": 572,
+        "docs": 471,
+        "logs": 0,
+        "doc_files": 129
+      },
+      "instruction": {
+        "bytes": 310,
+        "o200k_base": 79,
+        "cl100k_base": 79
+      },
+      "db_bytes": 1724416,
+      "initial_sync_ms": 111.3,
+      "rows": [
+        {
+          "phase": "setup",
+          "method": "zt",
+          "step": 0,
+          "wall_ms": 197.84,
+          "cpu_ms": 197.631,
+          "status": 0,
+          "command": "python3 -I ../zt.pyz setup --mode advisory",
+          "command_cost": {
+            "bytes": 42,
+            "o200k_base": 12,
+            "cl100k_base": 12
+          },
+          "output": {
+            "bytes": 1341,
+            "o200k_base": 438,
+            "cl100k_base": 435
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "8d620defb5faaef2f56a5355067555e1d5f603c04e268a78b6543447e5119d8d"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 6.526,
+          "cpu_ms": 10.288,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' 'exceed its search depth' .",
+          "command_cost": {
+            "bytes": 47,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 126,
+            "o200k_base": 24,
+            "cl100k_base": 24
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "0720755c83ae6d3de13c4e96859beac0b45b88ebbf2bbf6590c8d399e534e9ac"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 2.687,
+          "cpu_ms": 1.317,
+          "status": 0,
+          "command": "awk -v n=303 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./docs/html/topics/dependency-resolution.md",
+          "command_cost": {
+            "bytes": 124,
+            "o200k_base": 48,
+            "cl100k_base": 47
+          },
+          "output": {
+            "bytes": 347,
+            "o200k_base": 63,
+            "cl100k_base": 63
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "5f06a8422ed8124ddead1989060843a686b71c08c102f70c62e9b99f3741d325"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 70.813,
+          "cpu_ms": 70.669,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search 'exceed its search depth' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 95,
+            "o200k_base": 30,
+            "cl100k_base": 30
+          },
+          "output": {
+            "bytes": 196,
+            "o200k_base": 43,
+            "cl100k_base": 42
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "4e7e2f94e4bfdb57cbe536372b35c57402261ea6a9c6eb1c51a6a5ea52cf7986"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 75.96,
+          "cpu_ms": 75.43,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section docs/html/topics/dependency-resolution.md 14",
+          "command_cost": {
+            "bytes": 88,
+            "o200k_base": 24,
+            "cl100k_base": 24
+          },
+          "output": {
+            "bytes": 776,
+            "o200k_base": 185,
+            "cl100k_base": 185
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "71b519097973178080d58fa297fc8031c31436ab1817ca06b513263d9d864ed9"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 74.706,
+          "cpu_ms": 74.49,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search 'changes by redistributors' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 97,
+            "o200k_base": 29,
+            "cl100k_base": 29
+          },
+          "output": {
+            "bytes": 164,
+            "o200k_base": 43,
+            "cl100k_base": 41
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "f7d31534db672903856e7dae4162baf931a8256ae63686c73f4e3d3168dd6200"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 63.627,
+          "cpu_ms": 63.092,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section docs/html/development/issue-triage.md 11",
+          "command_cost": {
+            "bytes": 84,
+            "o200k_base": 27,
+            "cl100k_base": 26
+          },
+          "output": {
+            "bytes": 1826,
+            "o200k_base": 493,
+            "cl100k_base": 488
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "562fb3bae0f14e39862d9f1938f54333090dd19cde73f494410e918d125a7612"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 6.034,
+          "cpu_ms": 11.091,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' 'changes by redistributors' .",
+          "command_cost": {
+            "bytes": 49,
+            "o200k_base": 18,
+            "cl100k_base": 18
+          },
+          "output": {
+            "bytes": 94,
+            "o200k_base": 24,
+            "cl100k_base": 23
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "f040806c6050fb27121b65ee89f2fafd3bb01c4ecc298a0153e41750e5902cb3"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 1.481,
+          "cpu_ms": 1.184,
+          "status": 0,
+          "command": "awk -v n=306 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./docs/html/development/issue-triage.md",
+          "command_cost": {
+            "bytes": 120,
+            "o200k_base": 51,
+            "cl100k_base": 49
+          },
+          "output": {
+            "bytes": 1354,
+            "o200k_base": 328,
+            "cl100k_base": 330
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "6785543335af965d5364bcaf66cea2688e3c0f33377ecec7d87fc9cdf0d47717"
+        }
+      ]
+    },
+    {
+      "project": "mkdocs",
+      "trial": 3,
+      "tree": "7e760e8b29522cf75f938a26935a6047742951c2",
+      "counts": {
+        "files": 264,
+        "docs": 77,
+        "logs": 0,
+        "doc_files": 18
+      },
+      "instruction": {
+        "bytes": 310,
+        "o200k_base": 79,
+        "cl100k_base": 79
+      },
+      "db_bytes": 237568,
+      "initial_sync_ms": 35.99,
+      "rows": [
+        {
+          "phase": "setup",
+          "method": "zt",
+          "step": 0,
+          "wall_ms": 113.683,
+          "cpu_ms": 113.506,
+          "status": 0,
+          "command": "python3 -I ../zt.pyz setup --mode advisory",
+          "command_cost": {
+            "bytes": 42,
+            "o200k_base": 12,
+            "cl100k_base": 12
+          },
+          "output": {
+            "bytes": 1279,
+            "o200k_base": 421,
+            "cl100k_base": 419
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "f9c3c0c5c4b0cdc0beff5a98b27645bf7c536ce78f267df66274a0a1e29fea28"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 6.661,
+          "cpu_ms": 8.94,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' 'issue trackers' .",
+          "command_cost": {
+            "bytes": 38,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 91,
+            "o200k_base": 21,
+            "cl100k_base": 22
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "b222b8f18d62e4288e3358816e94989913d3ea846ca3b7b7204d00909841fc43"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 2.638,
+          "cpu_ms": 1.308,
+          "status": 0,
+          "command": "awk -v n=57 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./README.md",
+          "command_cost": {
+            "bytes": 91,
+            "o200k_base": 43,
+            "cl100k_base": 42
+          },
+          "output": {
+            "bytes": 1080,
+            "o200k_base": 310,
+            "cl100k_base": 304
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "2cfe7786eb23f820144c5fdc8e19062378625f98dbf2519cd514afba9e0dc1e6"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 74.147,
+          "cpu_ms": 73.947,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search 'issue trackers' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 86,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 160,
+            "o200k_base": 40,
+            "cl100k_base": 40
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "736390d0ba9f16fbb085f0b85337da5559ca1ca1d7c0b69e20de1a5f82ff240a"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 83.894,
+          "cpu_ms": 83.606,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section README.md 5",
+          "command_cost": {
+            "bytes": 55,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 1434,
+            "o200k_base": 438,
+            "cl100k_base": 433
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "9c4027300fad1eb7cd68a7eef15bf57d47e89b34c9ade1bce5d1aa0159a56176"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 67.34,
+          "cpu_ms": 66.854,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search 'Catalog of third-party plugins' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 102,
+            "o200k_base": 30,
+            "cl100k_base": 30
+          },
+          "output": {
+            "bytes": 148,
+            "o200k_base": 40,
+            "cl100k_base": 39
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "fdec2f9e594afcab73cd7422eff211c7c2143dadddf3afe9cc2f96d71ba650fe"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 63.253,
+          "cpu_ms": 62.984,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section README.md 3",
+          "command_cost": {
+            "bytes": 55,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 466,
+            "o200k_base": 147,
+            "cl100k_base": 147
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "882f75123dfbdf3ac29d62fad808e1bf16e6b384b0c07c4b291627fd310cc8f3"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 6.932,
+          "cpu_ms": 10.051,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' 'Catalog of third-party plugins' .",
+          "command_cost": {
+            "bytes": 54,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 79,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "b9163f620798893501934d2aead812e2b3668373952c8c51a8a719361fa8258c"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 2.441,
+          "cpu_ms": 1.097,
+          "status": 0,
+          "command": "awk -v n=47 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./README.md",
+          "command_cost": {
+            "bytes": 91,
+            "o200k_base": 43,
+            "cl100k_base": 42
+          },
+          "output": {
+            "bytes": 150,
+            "o200k_base": 35,
+            "cl100k_base": 34
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "6bca040dd72bc4a246e149a592dad57d48eb2545d84529cba0a8cd1674972659"
+        }
+      ]
+    },
+    {
+      "project": "pydantic",
+      "trial": 3,
+      "tree": "f97f82510f674faaf01e4a816f16f4d1a5f29310",
+      "counts": {
+        "files": 285,
+        "docs": 360,
+        "logs": 0,
+        "doc_files": 5
+      },
+      "instruction": {
+        "bytes": 310,
+        "o200k_base": 79,
+        "cl100k_base": 79
+      },
+      "db_bytes": 774144,
+      "initial_sync_ms": 58.16,
+      "rows": [
+        {
+          "phase": "setup",
+          "method": "zt",
+          "step": 0,
+          "wall_ms": 143.95,
+          "cpu_ms": 143.733,
+          "status": 0,
+          "command": "python3 -I ../zt.pyz setup --mode advisory",
+          "command_cost": {
+            "bytes": 42,
+            "o200k_base": 12,
+            "cl100k_base": 12
+          },
+          "output": {
+            "bytes": 1308,
+            "o200k_base": 431,
+            "cl100k_base": 427
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "799cd0c7d2cd86a7ca274dd1efbfc79910e766577c0fb11c24c2932e9b3d7168"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 8.471,
+          "cpu_ms": 10.446,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' '#11698' .",
+          "command_cost": {
+            "bytes": 30,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 146,
+            "o200k_base": 40,
+            "cl100k_base": 39
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "16eb12af9744dcfa2098cd5b6eb77e47475f4fe001a5c9c9c44d0edcc54ddeb3"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 2.826,
+          "cpu_ms": 1.613,
+          "status": 0,
+          "command": "awk -v n=71 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./HISTORY.md",
+          "command_cost": {
+            "bytes": 92,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "output": {
+            "bytes": 143,
+            "o200k_base": 38,
+            "cl100k_base": 36
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "0eca895a09f0d04d5019fb3183903a8fd8def46166f41492504765df51cad9aa"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 92.514,
+          "cpu_ms": 92.357,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search '#11698' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 78,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 216,
+            "o200k_base": 61,
+            "cl100k_base": 59
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "3378e8eec118bb325483c17543efe84f49768e32d472a333c06c1c16dae4ca8f"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 70.933,
+          "cpu_ms": 70.629,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section HISTORY.md 17",
+          "command_cost": {
+            "bytes": 57,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 490,
+            "o200k_base": 171,
+            "cl100k_base": 169
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "b922979f875a4ba8d24620e8fad868849a4d3007c8bd15aac54cef12b2985f3e"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 68.656,
+          "cpu_ms": 68.347,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search '#11666' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 78,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 234,
+            "o200k_base": 69,
+            "cl100k_base": 67
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "404501df7a90df2988bde069af2ac885b9a1f916fd84b08df25d2d501b7cecea"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 77.279,
+          "cpu_ms": 76.819,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section HISTORY.md 20",
+          "command_cost": {
+            "bytes": 57,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 1293,
+            "o200k_base": 414,
+            "cl100k_base": 406
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "6126eb08ff36e2b8cf55ba42d19252e3c780a1605146a248f0553559ae9f176a"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 9.536,
+          "cpu_ms": 21.191,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' '#11666' .",
+          "command_cost": {
+            "bytes": 30,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 164,
+            "o200k_base": 48,
+            "cl100k_base": 47
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "c8772465300dd25ab4c3c4fc0eaa0064b749903f9d827ca9d0025750c989081f"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 2.77,
+          "cpu_ms": 1.318,
+          "status": 0,
+          "command": "awk -v n=82 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./HISTORY.md",
+          "command_cost": {
+            "bytes": 92,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "output": {
+            "bytes": 940,
+            "o200k_base": 275,
+            "cl100k_base": 267
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "ae849cedb909d89158671521977f64dd7ffa7f28fcce9ca54fd1af7ebd5e7547"
+        }
+      ]
+    },
+    {
+      "project": "httpx",
+      "trial": 4,
+      "tree": "f4cad66013ad708bc9614d64f255663a349e55bd",
+      "counts": {
+        "files": 70,
+        "docs": 202,
+        "logs": 0,
+        "doc_files": 4
+      },
+      "instruction": {
+        "bytes": 310,
+        "o200k_base": 79,
+        "cl100k_base": 79
+      },
+      "db_bytes": 274432,
+      "initial_sync_ms": 17.1,
+      "rows": [
+        {
+          "phase": "setup",
+          "method": "zt",
+          "step": 0,
+          "wall_ms": 82.19,
+          "cpu_ms": 81.919,
+          "status": 0,
+          "command": "python3 -I ../zt.pyz setup --mode advisory",
+          "command_cost": {
+            "bytes": 42,
+            "o200k_base": 12,
+            "cl100k_base": 12
+          },
+          "output": {
+            "bytes": 1300,
+            "o200k_base": 428,
+            "cl100k_base": 425
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "085bf958a4fba05a5a7ad1828992a1b8d2a3efb2ceb519065609150883842d3f"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 68.065,
+          "cpu_ms": 66.721,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search '#3023' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 77,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 163,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "63567bbcbada680fc0b2cb7b77a7a8016fa4b8893dccac58a690366e66a0e5a8"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 84.475,
+          "cpu_ms": 82.982,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section CHANGELOG.md 10",
+          "command_cost": {
+            "bytes": 59,
+            "o200k_base": 20,
+            "cl100k_base": 20
+          },
+          "output": {
+            "bytes": 491,
+            "o200k_base": 159,
+            "cl100k_base": 159
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "907dd18039cad2c082415e0910711aabc31d717fd716a818fcf743f9cd3311d7"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 4.945,
+          "cpu_ms": 5.998,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' '#3023' .",
+          "command_cost": {
+            "bytes": 29,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 93,
+            "o200k_base": 23,
+            "cl100k_base": 23
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "6b3be0acb0c06036ef47139d90f1b04e88d66d0c7768a4ca4488cbd7ae4b51c7"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 1.63,
+          "cpu_ms": 1.352,
+          "status": 0,
+          "command": "awk -v n=62 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./CHANGELOG.md",
+          "command_cost": {
+            "bytes": 94,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "output": {
+            "bytes": 138,
+            "o200k_base": 34,
+            "cl100k_base": 34
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "f8354de7ca8be556a92fb7da66c164f132a027874097c978dc93256d7472f7b2"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 6.446,
+          "cpu_ms": 11.948,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' '#2852' .",
+          "command_cost": {
+            "bytes": 29,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 121,
+            "o200k_base": 32,
+            "cl100k_base": 32
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "cc755918a7839570510fd1edf77dc9ffc1fcdb3900479b9e76f0813ec7f4dfba"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 1.573,
+          "cpu_ms": 1.206,
+          "status": 0,
+          "command": "awk -v n=98 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./CHANGELOG.md",
+          "command_cost": {
+            "bytes": 94,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "output": {
+            "bytes": 115,
+            "o200k_base": 29,
+            "cl100k_base": 29
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "beb75b26150cd64d817b8c35fa68a812b43312403a056a36a9b883f61e95b9e8"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 79.649,
+          "cpu_ms": 78.339,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search '#2852' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 77,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 191,
+            "o200k_base": 53,
+            "cl100k_base": 52
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "78844da8e68bb032efe2c9bd784fb022a1cc609b31b13a1d4c7aa833398d3db2"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 82.529,
+          "cpu_ms": 81.055,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section CHANGELOG.md 19",
+          "command_cost": {
+            "bytes": 59,
+            "o200k_base": 20,
+            "cl100k_base": 20
+          },
+          "output": {
+            "bytes": 466,
+            "o200k_base": 153,
+            "cl100k_base": 153
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "88743ab206d5d8d7ef3f8154c68e0384524e1db5671ac9719c348f9e8a1d55b5"
+        }
+      ]
+    },
+    {
+      "project": "pip",
+      "trial": 4,
+      "tree": "d7697d1a06a276fbd9f7aa2af824f8834df236ca",
+      "counts": {
+        "files": 572,
+        "docs": 471,
+        "logs": 0,
+        "doc_files": 129
+      },
+      "instruction": {
+        "bytes": 310,
+        "o200k_base": 79,
+        "cl100k_base": 79
+      },
+      "db_bytes": 1724416,
+      "initial_sync_ms": 156.08,
+      "rows": [
+        {
+          "phase": "setup",
+          "method": "zt",
+          "step": 0,
+          "wall_ms": 255.27,
+          "cpu_ms": 255.415,
+          "status": 0,
+          "command": "python3 -I ../zt.pyz setup --mode advisory",
+          "command_cost": {
+            "bytes": 42,
+            "o200k_base": 12,
+            "cl100k_base": 12
+          },
+          "output": {
+            "bytes": 1342,
+            "o200k_base": 436,
+            "cl100k_base": 433
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "7d3c3b2a96f1111502a0784dd2539ed00d42c0a46ec02a766660213375b98ee9"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 93.622,
+          "cpu_ms": 93.452,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search 'exceed its search depth' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 95,
+            "o200k_base": 30,
+            "cl100k_base": 30
+          },
+          "output": {
+            "bytes": 196,
+            "o200k_base": 43,
+            "cl100k_base": 42
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "4e7e2f94e4bfdb57cbe536372b35c57402261ea6a9c6eb1c51a6a5ea52cf7986"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 111.253,
+          "cpu_ms": 111.014,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section docs/html/topics/dependency-resolution.md 14",
+          "command_cost": {
+            "bytes": 88,
+            "o200k_base": 24,
+            "cl100k_base": 24
+          },
+          "output": {
+            "bytes": 776,
+            "o200k_base": 185,
+            "cl100k_base": 185
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "71b519097973178080d58fa297fc8031c31436ab1817ca06b513263d9d864ed9"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 12.86,
+          "cpu_ms": 32.642,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' 'exceed its search depth' .",
+          "command_cost": {
+            "bytes": 47,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 126,
+            "o200k_base": 24,
+            "cl100k_base": 24
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "0720755c83ae6d3de13c4e96859beac0b45b88ebbf2bbf6590c8d399e534e9ac"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 1.819,
+          "cpu_ms": 1.479,
+          "status": 0,
+          "command": "awk -v n=303 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./docs/html/topics/dependency-resolution.md",
+          "command_cost": {
+            "bytes": 124,
+            "o200k_base": 48,
+            "cl100k_base": 47
+          },
+          "output": {
+            "bytes": 347,
+            "o200k_base": 63,
+            "cl100k_base": 63
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "5f06a8422ed8124ddead1989060843a686b71c08c102f70c62e9b99f3741d325"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 9.12,
+          "cpu_ms": 19.234,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' 'changes by redistributors' .",
+          "command_cost": {
+            "bytes": 49,
+            "o200k_base": 18,
+            "cl100k_base": 18
+          },
+          "output": {
+            "bytes": 94,
+            "o200k_base": 24,
+            "cl100k_base": 23
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "f040806c6050fb27121b65ee89f2fafd3bb01c4ecc298a0153e41750e5902cb3"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 1.855,
+          "cpu_ms": 1.314,
+          "status": 0,
+          "command": "awk -v n=306 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./docs/html/development/issue-triage.md",
+          "command_cost": {
+            "bytes": 120,
+            "o200k_base": 51,
+            "cl100k_base": 49
+          },
+          "output": {
+            "bytes": 1354,
+            "o200k_base": 328,
+            "cl100k_base": 330
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "6785543335af965d5364bcaf66cea2688e3c0f33377ecec7d87fc9cdf0d47717"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 71.466,
+          "cpu_ms": 71.013,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search 'changes by redistributors' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 97,
+            "o200k_base": 29,
+            "cl100k_base": 29
+          },
+          "output": {
+            "bytes": 164,
+            "o200k_base": 43,
+            "cl100k_base": 41
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "f7d31534db672903856e7dae4162baf931a8256ae63686c73f4e3d3168dd6200"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 61.388,
+          "cpu_ms": 61.018,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section docs/html/development/issue-triage.md 11",
+          "command_cost": {
+            "bytes": 84,
+            "o200k_base": 27,
+            "cl100k_base": 26
+          },
+          "output": {
+            "bytes": 1826,
+            "o200k_base": 493,
+            "cl100k_base": 488
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "562fb3bae0f14e39862d9f1938f54333090dd19cde73f494410e918d125a7612"
+        }
+      ]
+    },
+    {
+      "project": "mkdocs",
+      "trial": 4,
+      "tree": "7e760e8b29522cf75f938a26935a6047742951c2",
+      "counts": {
+        "files": 264,
+        "docs": 77,
+        "logs": 0,
+        "doc_files": 18
+      },
+      "instruction": {
+        "bytes": 310,
+        "o200k_base": 79,
+        "cl100k_base": 79
+      },
+      "db_bytes": 237568,
+      "initial_sync_ms": 38.23,
+      "rows": [
+        {
+          "phase": "setup",
+          "method": "zt",
+          "step": 0,
+          "wall_ms": 117.083,
+          "cpu_ms": 114.316,
+          "status": 0,
+          "command": "python3 -I ../zt.pyz setup --mode advisory",
+          "command_cost": {
+            "bytes": 42,
+            "o200k_base": 12,
+            "cl100k_base": 12
+          },
+          "output": {
+            "bytes": 1279,
+            "o200k_base": 422,
+            "cl100k_base": 420
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "2c464657685fa405d5677e0febc70655f35fc411d12a32b53048898b4cd100f9"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 71.055,
+          "cpu_ms": 70.756,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search 'issue trackers' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 86,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 160,
+            "o200k_base": 40,
+            "cl100k_base": 40
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "736390d0ba9f16fbb085f0b85337da5559ca1ca1d7c0b69e20de1a5f82ff240a"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 71.985,
+          "cpu_ms": 71.639,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section README.md 5",
+          "command_cost": {
+            "bytes": 55,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 1434,
+            "o200k_base": 438,
+            "cl100k_base": 433
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "9c4027300fad1eb7cd68a7eef15bf57d47e89b34c9ade1bce5d1aa0159a56176"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 5.981,
+          "cpu_ms": 7.564,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' 'issue trackers' .",
+          "command_cost": {
+            "bytes": 38,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 91,
+            "o200k_base": 21,
+            "cl100k_base": 22
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "b222b8f18d62e4288e3358816e94989913d3ea846ca3b7b7204d00909841fc43"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 2.628,
+          "cpu_ms": 1.315,
+          "status": 0,
+          "command": "awk -v n=57 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./README.md",
+          "command_cost": {
+            "bytes": 91,
+            "o200k_base": 43,
+            "cl100k_base": 42
+          },
+          "output": {
+            "bytes": 1080,
+            "o200k_base": 310,
+            "cl100k_base": 304
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "2cfe7786eb23f820144c5fdc8e19062378625f98dbf2519cd514afba9e0dc1e6"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 6.164,
+          "cpu_ms": 9.762,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' 'Catalog of third-party plugins' .",
+          "command_cost": {
+            "bytes": 54,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 79,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "b9163f620798893501934d2aead812e2b3668373952c8c51a8a719361fa8258c"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 1.387,
+          "cpu_ms": 1.077,
+          "status": 0,
+          "command": "awk -v n=47 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./README.md",
+          "command_cost": {
+            "bytes": 91,
+            "o200k_base": 43,
+            "cl100k_base": 42
+          },
+          "output": {
+            "bytes": 150,
+            "o200k_base": 35,
+            "cl100k_base": 34
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "6bca040dd72bc4a246e149a592dad57d48eb2545d84529cba0a8cd1674972659"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 64.079,
+          "cpu_ms": 63.903,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search 'Catalog of third-party plugins' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 102,
+            "o200k_base": 30,
+            "cl100k_base": 30
+          },
+          "output": {
+            "bytes": 148,
+            "o200k_base": 40,
+            "cl100k_base": 39
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "fdec2f9e594afcab73cd7422eff211c7c2143dadddf3afe9cc2f96d71ba650fe"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 79.617,
+          "cpu_ms": 79.346,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section README.md 3",
+          "command_cost": {
+            "bytes": 55,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 466,
+            "o200k_base": 147,
+            "cl100k_base": 147
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "882f75123dfbdf3ac29d62fad808e1bf16e6b384b0c07c4b291627fd310cc8f3"
+        }
+      ]
+    },
+    {
+      "project": "pydantic",
+      "trial": 4,
+      "tree": "f97f82510f674faaf01e4a816f16f4d1a5f29310",
+      "counts": {
+        "files": 285,
+        "docs": 360,
+        "logs": 0,
+        "doc_files": 5
+      },
+      "instruction": {
+        "bytes": 310,
+        "o200k_base": 79,
+        "cl100k_base": 79
+      },
+      "db_bytes": 774144,
+      "initial_sync_ms": 52.35,
+      "rows": [
+        {
+          "phase": "setup",
+          "method": "zt",
+          "step": 0,
+          "wall_ms": 140.051,
+          "cpu_ms": 139.886,
+          "status": 0,
+          "command": "python3 -I ../zt.pyz setup --mode advisory",
+          "command_cost": {
+            "bytes": 42,
+            "o200k_base": 12,
+            "cl100k_base": 12
+          },
+          "output": {
+            "bytes": 1308,
+            "o200k_base": 428,
+            "cl100k_base": 425
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "4f736404a8657fd952e64ebb56c2fc8408c3b4ebd407f1944586e09da24a78fc"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 67.823,
+          "cpu_ms": 67.571,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search '#11698' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 78,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 216,
+            "o200k_base": 61,
+            "cl100k_base": 59
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "3378e8eec118bb325483c17543efe84f49768e32d472a333c06c1c16dae4ca8f"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 1,
+          "wall_ms": 85.278,
+          "cpu_ms": 84.998,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section HISTORY.md 17",
+          "command_cost": {
+            "bytes": 57,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 490,
+            "o200k_base": 171,
+            "cl100k_base": 169
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "b922979f875a4ba8d24620e8fad868849a4d3007c8bd15aac54cef12b2985f3e"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 8.027,
+          "cpu_ms": 7.514,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' '#11698' .",
+          "command_cost": {
+            "bytes": 30,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 146,
+            "o200k_base": 40,
+            "cl100k_base": 39
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "16eb12af9744dcfa2098cd5b6eb77e47475f4fe001a5c9c9c44d0edcc54ddeb3"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 1,
+          "wall_ms": 2.709,
+          "cpu_ms": 1.373,
+          "status": 0,
+          "command": "awk -v n=71 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./HISTORY.md",
+          "command_cost": {
+            "bytes": 92,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "output": {
+            "bytes": 143,
+            "o200k_base": 38,
+            "cl100k_base": 36
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "0eca895a09f0d04d5019fb3183903a8fd8def46166f41492504765df51cad9aa"
+        },
+        {
+          "phase": "locate",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 6.87,
+          "cpu_ms": 8.721,
+          "status": 0,
+          "command": "rg -nH -F -g '*.md' '#11666' .",
+          "command_cost": {
+            "bytes": 30,
+            "o200k_base": 16,
+            "cl100k_base": 16
+          },
+          "output": {
+            "bytes": 164,
+            "o200k_base": 48,
+            "cl100k_base": 47
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "c8772465300dd25ab4c3c4fc0eaa0064b749903f9d827ca9d0025750c989081f"
+        },
+        {
+          "phase": "read",
+          "method": "shell",
+          "step": 2,
+          "wall_ms": 2.97,
+          "cpu_ms": 1.648,
+          "status": 0,
+          "command": "awk -v n=82 '/^#+[[:space:]]/{if(NR>n)exit;s=\"\"}{s=s $0 ORS}END{printf \"%s\",s}' ./HISTORY.md",
+          "command_cost": {
+            "bytes": 92,
+            "o200k_base": 44,
+            "cl100k_base": 43
+          },
+          "output": {
+            "bytes": 940,
+            "o200k_base": 275,
+            "cl100k_base": 267
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "ae849cedb909d89158671521977f64dd7ffa7f28fcce9ca54fd1af7ebd5e7547"
+        },
+        {
+          "phase": "locate",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 73.516,
+          "cpu_ms": 73.017,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz search '#11666' --compact --glob '**/*.md'",
+          "command_cost": {
+            "bytes": 78,
+            "o200k_base": 27,
+            "cl100k_base": 27
+          },
+          "output": {
+            "bytes": 234,
+            "o200k_base": 69,
+            "cl100k_base": 67
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "404501df7a90df2988bde069af2ac885b9a1f916fd84b08df25d2d501b7cecea"
+        },
+        {
+          "phase": "read",
+          "method": "zt",
+          "step": 2,
+          "wall_ms": 71.412,
+          "cpu_ms": 70.011,
+          "status": 0,
+          "command": "python3 -I .zerotoken/zerotoken.pyz section HISTORY.md 20",
+          "command_cost": {
+            "bytes": 57,
+            "o200k_base": 19,
+            "cl100k_base": 19
+          },
+          "output": {
+            "bytes": 1293,
+            "o200k_base": 414,
+            "cl100k_base": 406
+          },
+          "stderr": {
+            "bytes": 0,
+            "o200k_base": 0,
+            "cl100k_base": 0
+          },
+          "output_sha256": "6126eb08ff36e2b8cf55ba42d19252e3c780a1605146a248f0553559ae9f176a"
+        }
+      ]
+    }
+  ]
+}

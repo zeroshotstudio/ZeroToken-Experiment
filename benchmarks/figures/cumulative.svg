@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="544" viewBox="0 0 1000 544" role="img">
+<title>The gap grew with use</title><desc>Four projects combined  ·  Median across five runs  ·  Lower is better</desc>
+<rect width="1000" height="544" rx="16" fill="#101b26"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="38.00" y="42.00" fill="#ffab73" font-size="17" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, monospace">01   /   CUMULATIVE TOKENS</text>
+<text x="960.00" y="42.00" fill="#afc0ce" font-size="16" font-weight="600" text-anchor="end" font-family="DejaVu Sans Mono, monospace">ZEROTOKEN   /   0.1.1</text>
+<text x="38.00" y="88.00" fill="#f4f8fa" font-size="32" font-weight="700" text-anchor="start">The gap grew with use</text>
+<text x="38.00" y="123.00" fill="#afc0ce" font-size="20" font-weight="400" text-anchor="start">Four projects combined  ·  Median across five runs  ·  Lower is better</text>
+<path d="M108.00 444.00 L762.00 444.00" stroke="#30404f" stroke-width="1.5"/>
+<text x="89.00" y="450.00" fill="#afc0ce" font-size="17" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, monospace">0</text>
+<path d="M108.00 388.40 L762.00 388.40" stroke="#30404f" stroke-width="1.5"/>
+<text x="89.00" y="394.40" fill="#afc0ce" font-size="17" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, monospace">3,000</text>
+<path d="M108.00 332.80 L762.00 332.80" stroke="#30404f" stroke-width="1.5"/>
+<text x="89.00" y="338.80" fill="#afc0ce" font-size="17" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, monospace">6,000</text>
+<path d="M108.00 277.20 L762.00 277.20" stroke="#30404f" stroke-width="1.5"/>
+<text x="89.00" y="283.20" fill="#afc0ce" font-size="17" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, monospace">9,000</text>
+<path d="M108.00 221.60 L762.00 221.60" stroke="#30404f" stroke-width="1.5"/>
+<text x="89.00" y="227.60" fill="#afc0ce" font-size="17" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, monospace">12,000</text>
+<path d="M108.00 166.00 L762.00 166.00" stroke="#30404f" stroke-width="1.5"/>
+<text x="89.00" y="172.00" fill="#afc0ce" font-size="17" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, monospace">15,000</text>
+<text x="108.00" y="478.00" fill="#afc0ce" font-size="18" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">0</text>
+<text x="258.00" y="478.00" fill="#afc0ce" font-size="18" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">3</text>
+<text x="408.00" y="478.00" fill="#afc0ce" font-size="18" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">6</text>
+<text x="558.00" y="478.00" fill="#afc0ce" font-size="18" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">9</text>
+<text x="708.00" y="478.00" fill="#afc0ce" font-size="18" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">12</text>
+<text x="758.00" y="478.00" fill="#afc0ce" font-size="18" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">13</text>
+<text x="108.00" y="518.00" fill="#afc0ce" font-size="18" font-weight="400" text-anchor="start">Tasks per project     /     0 includes setup     /     13 includes a file edit</text>
+<polyline points="108.00,377.91 158.00,373.57 208.00,368.37 258.00,350.57 308.00,346.46 358.00,341.29 408.00,294.51 458.00,290.32 508.00,285.00 558.00,259.59 608.00,255.63 658.00,250.20 708.00,199.82 758.00,186.94" stroke="#ffab73" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<circle cx="108.00" cy="377.91" r="5" stroke="#101b26" stroke-width="2" fill="#ffab73"/>
+<circle cx="158.00" cy="373.57" r="5" stroke="#101b26" stroke-width="2" fill="#ffab73"/>
+<circle cx="208.00" cy="368.37" r="5" stroke="#101b26" stroke-width="2" fill="#ffab73"/>
+<circle cx="258.00" cy="350.57" r="5" stroke="#101b26" stroke-width="2" fill="#ffab73"/>
+<circle cx="308.00" cy="346.46" r="5" stroke="#101b26" stroke-width="2" fill="#ffab73"/>
+<circle cx="358.00" cy="341.29" r="5" stroke="#101b26" stroke-width="2" fill="#ffab73"/>
+<circle cx="408.00" cy="294.51" r="5" stroke="#101b26" stroke-width="2" fill="#ffab73"/>
+<circle cx="458.00" cy="290.32" r="5" stroke="#101b26" stroke-width="2" fill="#ffab73"/>
+<circle cx="508.00" cy="285.00" r="5" stroke="#101b26" stroke-width="2" fill="#ffab73"/>
+<circle cx="558.00" cy="259.59" r="5" stroke="#101b26" stroke-width="2" fill="#ffab73"/>
+<circle cx="608.00" cy="255.63" r="5" stroke="#101b26" stroke-width="2" fill="#ffab73"/>
+<circle cx="658.00" cy="250.20" r="5" stroke="#101b26" stroke-width="2" fill="#ffab73"/>
+<circle cx="708.00" cy="199.82" r="5" stroke="#101b26" stroke-width="2" fill="#ffab73"/>
+<circle cx="758.00" cy="186.94" r="5" stroke="#101b26" stroke-width="2" fill="#ffab73"/>
+<text x="790.00" y="180.94" fill="#ffab73" font-size="21" font-weight="600" text-anchor="start">ZeroToken</text>
+<text x="790.00" y="215.94" fill="#f4f8fa" font-size="30" font-weight="700" text-anchor="start">13,870</text>
+<text x="114.00" y="357.91" fill="#ffab73" font-size="18" font-weight="700" text-anchor="start">3,566</text>
+<polyline points="108.00,444.00 158.00,442.57 208.00,440.27 258.00,431.88 308.00,430.43 358.00,428.17 408.00,392.13 458.00,390.61 508.00,388.20 558.00,372.85 608.00,371.55 658.00,369.03 708.00,330.30 758.00,328.00" stroke="#5edbc9" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<circle cx="108.00" cy="444.00" r="5" stroke="#101b26" stroke-width="2" fill="#5edbc9"/>
+<circle cx="158.00" cy="442.57" r="5" stroke="#101b26" stroke-width="2" fill="#5edbc9"/>
+<circle cx="208.00" cy="440.27" r="5" stroke="#101b26" stroke-width="2" fill="#5edbc9"/>
+<circle cx="258.00" cy="431.88" r="5" stroke="#101b26" stroke-width="2" fill="#5edbc9"/>
+<circle cx="308.00" cy="430.43" r="5" stroke="#101b26" stroke-width="2" fill="#5edbc9"/>
+<circle cx="358.00" cy="428.17" r="5" stroke="#101b26" stroke-width="2" fill="#5edbc9"/>
+<circle cx="408.00" cy="392.13" r="5" stroke="#101b26" stroke-width="2" fill="#5edbc9"/>
+<circle cx="458.00" cy="390.61" r="5" stroke="#101b26" stroke-width="2" fill="#5edbc9"/>
+<circle cx="508.00" cy="388.20" r="5" stroke="#101b26" stroke-width="2" fill="#5edbc9"/>
+<circle cx="558.00" cy="372.85" r="5" stroke="#101b26" stroke-width="2" fill="#5edbc9"/>
+<circle cx="608.00" cy="371.55" r="5" stroke="#101b26" stroke-width="2" fill="#5edbc9"/>
+<circle cx="658.00" cy="369.03" r="5" stroke="#101b26" stroke-width="2" fill="#5edbc9"/>
+<circle cx="708.00" cy="330.30" r="5" stroke="#101b26" stroke-width="2" fill="#5edbc9"/>
+<circle cx="758.00" cy="328.00" r="5" stroke="#101b26" stroke-width="2" fill="#5edbc9"/>
+<text x="790.00" y="322.00" fill="#5edbc9" font-size="21" font-weight="600" text-anchor="start">Shell</text>
+<text x="790.00" y="357.00" fill="#f4f8fa" font-size="30" font-weight="700" text-anchor="start">6,259</text>
+</g>
+</svg>

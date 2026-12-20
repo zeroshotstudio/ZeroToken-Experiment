@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="622" viewBox="0 0 1000 622" role="img">
+<title>The baseline changes the conclusion</title><desc>Four sections per file, including startup  ·  Each panel has its own token scale</desc>
+<rect width="1000" height="622" rx="16" fill="#101b26"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="38.00" y="42.00" fill="#ffab73" font-size="17" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, monospace">02   /   DOCUMENT RETRIEVAL</text>
+<text x="960.00" y="42.00" fill="#afc0ce" font-size="16" font-weight="600" text-anchor="end" font-family="DejaVu Sans Mono, monospace">ZEROTOKEN   /   0.1.1</text>
+<text x="38.00" y="88.00" fill="#f4f8fa" font-size="32" font-weight="700" text-anchor="start">The baseline changes the conclusion</text>
+<text x="38.00" y="123.00" fill="#afc0ce" font-size="20" font-weight="400" text-anchor="start">Four sections per file, including startup  ·  Each panel has its own token scale</text>
+<path d="M38.00 150.00 L473.00 150.00" stroke="#30404f" stroke-width="1.5"/>
+<text x="38.00" y="185.00" fill="#f4f8fa" font-size="23" font-weight="700" text-anchor="start">Pydantic</text>
+<text x="38.00" y="226.00" fill="#adbed9" font-size="19" font-weight="600" text-anchor="start">Full file</text>
+<rect x="156.00" y="212.00" width="214.00" height="14" rx="2" fill="#adbed9"/>
+<text x="470.00" y="226.00" fill="#f4f8fa" font-size="21" font-weight="600" text-anchor="end" font-family="DejaVu Sans Mono, monospace">88,534</text>
+<text x="38.00" y="269.00" fill="#ffab73" font-size="19" font-weight="600" text-anchor="start">ZeroToken</text>
+<rect x="156.00" y="255.00" width="5.68" height="14" rx="2" fill="#ffab73"/>
+<text x="470.00" y="269.00" fill="#f4f8fa" font-size="21" font-weight="600" text-anchor="end" font-family="DejaVu Sans Mono, monospace">2,350</text>
+<text x="38.00" y="312.00" fill="#5edbc9" font-size="19" font-weight="600" text-anchor="start">awk</text>
+<rect x="156.00" y="298.00" width="2.10" height="14" rx="2" fill="#5edbc9"/>
+<text x="470.00" y="312.00" fill="#f4f8fa" font-size="21" font-weight="600" text-anchor="end" font-family="DejaVu Sans Mono, monospace">870</text>
+<path d="M518.00 150.00 L953.00 150.00" stroke="#30404f" stroke-width="1.5"/>
+<text x="518.00" y="185.00" fill="#f4f8fa" font-size="23" font-weight="700" text-anchor="start">HTTPX</text>
+<text x="518.00" y="226.00" fill="#adbed9" font-size="19" font-weight="600" text-anchor="start">Full file</text>
+<rect x="636.00" y="212.00" width="214.00" height="14" rx="2" fill="#adbed9"/>
+<text x="950.00" y="226.00" fill="#f4f8fa" font-size="21" font-weight="600" text-anchor="end" font-family="DejaVu Sans Mono, monospace">13,897</text>
+<text x="518.00" y="269.00" fill="#ffab73" font-size="19" font-weight="600" text-anchor="start">ZeroToken</text>
+<rect x="636.00" y="255.00" width="31.86" height="14" rx="2" fill="#ffab73"/>
+<text x="950.00" y="269.00" fill="#f4f8fa" font-size="21" font-weight="600" text-anchor="end" font-family="DejaVu Sans Mono, monospace">2,069</text>
+<text x="518.00" y="312.00" fill="#5edbc9" font-size="19" font-weight="600" text-anchor="start">awk</text>
+<rect x="636.00" y="298.00" width="9.42" height="14" rx="2" fill="#5edbc9"/>
+<text x="950.00" y="312.00" fill="#f4f8fa" font-size="21" font-weight="600" text-anchor="end" font-family="DejaVu Sans Mono, monospace">612</text>
+<path d="M38.00 364.00 L473.00 364.00" stroke="#30404f" stroke-width="1.5"/>
+<text x="38.00" y="399.00" fill="#f4f8fa" font-size="23" font-weight="700" text-anchor="start">pip</text>
+<text x="38.00" y="440.00" fill="#adbed9" font-size="19" font-weight="600" text-anchor="start">Full file</text>
+<rect x="156.00" y="426.00" width="171.85" height="14" rx="2" fill="#adbed9"/>
+<text x="470.00" y="440.00" fill="#f4f8fa" font-size="21" font-weight="600" text-anchor="end" font-family="DejaVu Sans Mono, monospace">4,012</text>
+<text x="38.00" y="483.00" fill="#ffab73" font-size="19" font-weight="600" text-anchor="start">ZeroToken</text>
+<rect x="156.00" y="469.00" width="214.00" height="14" rx="2" fill="#ffab73"/>
+<text x="470.00" y="483.00" fill="#f4f8fa" font-size="21" font-weight="600" text-anchor="end" font-family="DejaVu Sans Mono, monospace">4,996</text>
+<text x="38.00" y="526.00" fill="#5edbc9" font-size="19" font-weight="600" text-anchor="start">awk</text>
+<rect x="156.00" y="512.00" width="147.01" height="14" rx="2" fill="#5edbc9"/>
+<text x="470.00" y="526.00" fill="#f4f8fa" font-size="21" font-weight="600" text-anchor="end" font-family="DejaVu Sans Mono, monospace">3,432</text>
+<path d="M518.00 364.00 L953.00 364.00" stroke="#30404f" stroke-width="1.5"/>
+<text x="518.00" y="399.00" fill="#f4f8fa" font-size="23" font-weight="700" text-anchor="start">MkDocs</text>
+<text x="518.00" y="440.00" fill="#adbed9" font-size="19" font-weight="600" text-anchor="start">Full file</text>
+<rect x="636.00" y="426.00" width="96.64" height="14" rx="2" fill="#adbed9"/>
+<text x="950.00" y="440.00" fill="#f4f8fa" font-size="21" font-weight="600" text-anchor="end" font-family="DejaVu Sans Mono, monospace">779</text>
+<text x="518.00" y="483.00" fill="#ffab73" font-size="19" font-weight="600" text-anchor="start">ZeroToken</text>
+<rect x="636.00" y="469.00" width="214.00" height="14" rx="2" fill="#ffab73"/>
+<text x="950.00" y="483.00" fill="#f4f8fa" font-size="21" font-weight="600" text-anchor="end" font-family="DejaVu Sans Mono, monospace">1,725</text>
+<text x="518.00" y="526.00" fill="#5edbc9" font-size="19" font-weight="600" text-anchor="start">awk</text>
+<rect x="636.00" y="512.00" width="49.87" height="14" rx="2" fill="#5edbc9"/>
+<text x="950.00" y="526.00" fill="#f4f8fa" font-size="21" font-weight="600" text-anchor="end" font-family="DejaVu Sans Mono, monospace">402</text>
+<path d="M38.00 566.00 L954.00 566.00" stroke="#30404f" stroke-width="1.5"/>
+<text x="38.00" y="601.00" fill="#afc0ce" font-size="18" font-weight="400" text-anchor="start">Full file counts one read. Both section methods returned the requested text exactly.</text>
+</g>
+</svg>

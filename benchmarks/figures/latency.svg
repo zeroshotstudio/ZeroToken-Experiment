@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="446" viewBox="0 0 1000 446" role="img">
+<title>After the cooldown, the same lookup slowed down</title><desc>Synthetic Git worktrees  ·  Median milliseconds per CLI call  ·  Five runs</desc>
+<rect width="1000" height="446" rx="16" fill="#101b26"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="38.00" y="42.00" fill="#ffab73" font-size="17" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, monospace">03   /   LOOKUP LATENCY</text>
+<text x="960.00" y="42.00" fill="#afc0ce" font-size="16" font-weight="600" text-anchor="end" font-family="DejaVu Sans Mono, monospace">ZEROTOKEN   /   0.1.1</text>
+<text x="38.00" y="88.00" fill="#f4f8fa" font-size="32" font-weight="700" text-anchor="start">After the cooldown, the same lookup slowed down</text>
+<text x="38.00" y="123.00" fill="#afc0ce" font-size="20" font-weight="400" text-anchor="start">Synthetic Git worktrees  ·  Median milliseconds per CLI call  ·  Five runs</text>
+<text x="38.00" y="212.00" fill="#f4f8fa" font-size="22" font-weight="700" text-anchor="start">1,000 files</text>
+<text x="223.00" y="194.00" fill="#5edbc9" font-size="19" font-weight="600" text-anchor="start">Warm</text>
+<rect x="344.00" y="178.00" width="37.52" height="16" rx="2" fill="#5edbc9"/>
+<text x="393.52" y="194.00" fill="#f4f8fa" font-size="19" font-weight="600" text-anchor="start">70.6 ms</text>
+<text x="223.00" y="234.00" fill="#ffab73" font-size="19" font-weight="600" text-anchor="start">After 1.6 s</text>
+<rect x="344.00" y="218.00" width="81.98" height="16" rx="2" fill="#ffab73"/>
+<text x="437.98" y="234.00" fill="#f4f8fa" font-size="19" font-weight="600" text-anchor="start">154.4 ms</text>
+<text x="38.00" y="337.00" fill="#f4f8fa" font-size="22" font-weight="700" text-anchor="start">10,000 files</text>
+<text x="223.00" y="319.00" fill="#5edbc9" font-size="19" font-weight="600" text-anchor="start">Warm</text>
+<rect x="344.00" y="303.00" width="40.29" height="16" rx="2" fill="#5edbc9"/>
+<text x="396.29" y="319.00" fill="#f4f8fa" font-size="19" font-weight="600" text-anchor="start">75.9 ms</text>
+<text x="223.00" y="359.00" fill="#ffab73" font-size="19" font-weight="600" text-anchor="start">After 1.6 s</text>
+<rect x="344.00" y="343.00" width="426.06" height="16" rx="2" fill="#ffab73"/>
+<text x="782.06" y="359.00" fill="#f4f8fa" font-size="19" font-weight="600" text-anchor="start">802.2 ms</text>
+<text x="38.00" y="419.00" fill="#afc0ce" font-size="18" font-weight="400" text-anchor="start">The 1.6-second wait is excluded. Both calls returned the same path.</text>
+</g>
+</svg>
